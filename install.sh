@@ -28,5 +28,4 @@ chown -R www-data:www-data /etc/nginx/acme_state
 chmod 700 /etc/nginx/acme_state
 
 echo "=== 完成！ NGINX + ACME module 已安装 ==="
-pkill nginx
-nginx
+pkill nginx && nginx
